@@ -1,0 +1,27 @@
+POST http://localhost:3333/seres
+Content-Type: application/json
+
+{
+    "name": "Ser teste",
+    "specie": "Fada",
+    "universe": "Terra 500"
+}
+###
+
+GET http://localhost:3333/seres
+
+
+###
+
+PUT http://localhost:3333/seres/id-do-ser-a-ser-atualizado
+Content-Type:  application/json
+
+{
+    "name": "Alterei esse ser",
+    "specie": "Epecie atualizada",
+    "universe": "Universo atualizado"
+}
+
+###
+
+DELETE  http://localhost:3333/videos/id-do-ser-a-ser-deletado
