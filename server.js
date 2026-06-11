@@ -1,5 +1,5 @@
 import { fastify } from 'fastify';
-import { DatabaseMYSQL } from './database-mysql';
+import { DatabaseMYSQL } from './database-mysql.js';
 import 'dotenv/config';
 const { PORT } = process.env;
 

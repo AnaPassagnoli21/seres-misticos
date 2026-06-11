@@ -28,7 +28,7 @@ export class DatabaseMYSQL {
 
 
         await sql.execute(
-            'INSERT INTO videos (id, name, specie, universe) VALUES (?, ?, ?, ?)',
+            'INSERT INTO seres (id, name, specie, universe) VALUES (?, ?, ?, ?)',
             [seresId, name, specie, universe]
         );
     }
